@@ -1,16 +1,39 @@
-# React + Vite
+# Youtube-Clone
+🎬 A YouTube clone built using modern web technologies like React with video listing and responsive UI powered by the YouTube Data API.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+📌 YouTube Clone
+A fully responsive YouTube clone that replicates core features of YouTube such as video browsing and playback using the YouTube Data API.
 
-Currently, two official plugins are available:
+🚀 Features
+📺 Watch videos with embedded player
+📂 Browse popular / trending videos
+📱 Fully responsive design (mobile + desktop)
+⚡ Fast and optimized UI
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🛠 Tech Stack
+Frontend: React.js / HTML / CSS / JavaScript
+API: YouTube Data API v3
+Styling: CSS
 
-## React Compiler
+Future Improvements
+Searching
+User authentication
+Dark mode
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🙌 Acknowledgements
+YouTube Data API
+Google Developers
 
-## Expanding the ESLint configuration
+📄 License
+This project is for learning purposes only.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+This project was built to strengthen my understanding of React, API integration, component architecture, and real-world frontend development.
+
+📸 Screenshots:
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2e82cb75-f672-4dd1-a6c4-ce93eedace14" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3de12106-5cd3-4afd-8f90-738747a27455" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/66e870f5-9bf3-4dda-a87e-013dfb826fe1" />
+
+
