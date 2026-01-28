@@ -32,8 +32,11 @@ This project was built to strengthen my understanding of React, API integration,
 
 📸 Screenshots:
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2e82cb75-f672-4dd1-a6c4-ce93eedace14" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3de12106-5cd3-4afd-8f90-738747a27455" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/66e870f5-9bf3-4dda-a87e-013dfb826fe1" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/36ccc3de-12a7-4514-a499-1e349bf159f1" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/67e18404-e5f8-4776-b39f-9a7295e307ad" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ff0eb9b0-5b41-49b8-a4be-6ad82fd7602b" />
+
 
 
